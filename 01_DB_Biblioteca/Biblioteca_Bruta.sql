@@ -1,10 +1,11 @@
---CREATE DATABASE BibliotecaProjeto;
--- GO
+CREATE DATABASE BibliotecaProjeto;
+GO
+
 USE BibliotecaProjeto;
 GO
 
--- 2. Tabela bruta bagunçada
-/*CREATE TABLE Biblioteca_Bruta (
+ 2. Tabela bruta bagunçada
+    CREATE TABLE Biblioteca_Bruta (
     Id INT IDENTITY(1,1),
     NomeUsuario VARCHAR(100),
     CPFUsuario VARCHAR(20),
@@ -15,7 +16,7 @@ GO
 );
 GO
 
--- 3. Inserindo dados com inconsistências
+3. Inserindo dados com inconsistências
 INSERT INTO Biblioteca_Bruta (NomeUsuario, CPFUsuario, TituloLivro, CategoriaLivro, DataEmprestimoTexto, ValorMultaTexto)
 VALUES 
 ('Maria Silva', '123.456.789-00', 'Dom Casmurro', 'Literatura', '2026-08-01', '0.00'),
